@@ -1,0 +1,116 @@
+name: Export Repository Snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      include_json:
+        description: "Include static JSON catalogs (uncheck if repo is huge)"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate repository text snapshot
+        env:
+          INCLUDE_JSON: ${{ inputs.include_json }}
+        run: |
+          python3 - << 'EOF'
+          import os
+          from pathlib import Path
+
+          root = Path(".")
+          out_path = Path("exactcartpart-snapshot.txt")
+          include_json = os.environ.get("INCLUDE_JSON", "true").lower() == "true"
+
+          # Directories to skip completely
+          skip_dirs = {
+              ".git",
+              "node_modules",
+              ".next",
+              "out",
+              "dist",
+              "build",
+              ".vercel",
+              "coverage",
+          }
+
+          # Specific files to skip (noisy lockfiles, build info, etc.)
+          skip_files = {
+              "package-lock.json",
+              "yarn.lock",
+              "pnpm-lock.yaml",
+              "bun.lockb",
+              "tsconfig.tsbuildinfo",
+              "exactcartpart-snapshot.txt",
+          }
+
+          # Binary / non-text extensions to skip
+          skip_exts = {
+              ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".avif",
+              ".woff", ".woff2", ".ttf", ".eot", ".otf",
+              ".pdf", ".zip", ".tar", ".gz", ".mp4", ".mp3", ".mov",
+              ".pyc", ".so", ".dll", ".exe",
+          }
+
+          collected_files = []
+          for dirpath, dirnames, filenames in os.walk(root):
+              dirnames[:] = sorted(d for d in dirnames if d not in skip_dirs)
+              for filename in sorted(filenames):
+                  if filename in skip_files:
+                      continue
+                  file_path = Path(dirpath) / filename
+                  rel_path = file_path.relative_to(root).as_posix()
+                  ext = file_path.suffix.lower()
+
+                  if ext in skip_exts:
+                      continue
+                  if ext == ".json" and not include_json and filename not in {"package.json", "tsconfig.json"}:
+                      continue
+
+                  collected_files.append((rel_path, file_path))
+
+          with out_path.open("w", encoding="utf-8") as out:
+              out.write("================================================================================\n")
+              out.write("REPOSITORY SNAPSHOT: waysales1995-dev/exactcartpart (ExactCartPart.com)\n")
+              out.write(f"TOTAL FILES INCLUDED: {len(collected_files)}\n")
+              out.write("================================================================================\n\n")
+
+              out.write("DIRECTORY & FILE MANIFEST\n")
+              out.write("--------------------------------------------------------------------------------\n")
+              for rel_path, _ in collected_files:
+                  out.write(f"- {rel_path}\n")
+              out.write("\n")
+
+              for rel_path, file_path in collected_files:
+                  out.write("================================================================================\n")
+                  out.write(f"FILE: {rel_path}\n")
+                  out.write("================================================================================\n")
+                  try:
+                      content = file_path.read_text(encoding="utf-8")
+                      out.write(content)
+                      if not content.endswith("\n"):
+                          out.write("\n")
+                  except Exception as e:
+                      out.write(f"[Could not read file as UTF-8: {e}]\n")
+                  out.write("\n")
+
+          size_kb = out_path.stat().st_size / 1024
+          print(f"Created {out_path} with {len(collected_files)} files ({size_kb:.1f} KB)")
+          EOF
+
+      - name: Upload snapshot artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: exactcartpart-snapshot
+          path: exactcartpart-snapshot.txt
+          retention-days: 7
