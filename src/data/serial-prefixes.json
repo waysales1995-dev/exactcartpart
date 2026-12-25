@@ -1,0 +1,219 @@
+[
+  {
+    "brand": "Club Car",
+    "prefix": "AG",
+    "model": "Precedent DS / Precedent gas variants",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory identifies AG as Precedent DS gasoline. Use the full serial/build code to confirm exact model and year.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-gas"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AC",
+    "model": "Precedent DS electric",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists AC as Precedent DS electric.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-ds-electric-48v"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AQ",
+    "model": "Precedent DS electric",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists AQ as Precedent DS electric.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-ds-electric-48v"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "PH",
+    "model": "Precedent i2 electric",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists PH as Precedent i2 electric. It does not by itself establish voltage or exact component fitment.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-electric"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "PQ",
+    "model": "Precedent i2 electric",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists PQ as Precedent i2 electric. It does not by itself establish voltage or exact component fitment.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-electric"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "JE",
+    "model": "Precedent i2 ERIC electric",
+    "powertrain": "Electric / ERIC",
+    "notes": "Official Club Car directory lists JE as Precedent i2 electric with ERIC charger.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-electric"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "JC",
+    "model": "No match in current official prefix table",
+    "powertrain": "Unknown",
+    "notes": "Not found in the current Club Car directory used for this seed. Check the complete serial with Club Car rather than inferring model or year.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": null
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AN",
+    "model": "Tempo Connect, Li-ion ERIC 2-passenger",
+    "powertrain": "Lithium electric",
+    "notes": "Current official prefix directory lists AN for this configuration.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AW",
+    "model": "Onward, gas ECH440, 6-passenger lifted",
+    "powertrain": "Gasoline",
+    "notes": "Current official prefix directory lists this exact configuration.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AX",
+    "model": "Onward, electric ERIC, 6-passenger lifted",
+    "powertrain": "Electric / ERIC",
+    "notes": "Current official prefix directory lists this exact configuration.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BR",
+    "model": "Tempo 2+2, electric ERIC",
+    "powertrain": "Electric / ERIC",
+    "notes": "Current official prefix directory lists this Tempo configuration.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BQ",
+    "model": "Onward, gas ECH440 2-passenger",
+    "powertrain": "Gasoline",
+    "notes": "Current official prefix directory lists this exact configuration.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "EZGO",
+    "prefix": "",
+    "model": "Serial number alone does not decode year",
+    "powertrain": "Check manufacturer's number and cart label",
+    "notes": "For TXT / Marathon, the cited guide says the serial is six or seven digits and does not indicate year. The manufacturer's number format and final digits are useful, but verify the exact code and model; do not infer voltage from serial alone.",
+    "sourceUrl": "https://www.buggiesunlimited.com/ezgo-serial.asp",
+    "cartSlug": null,
+    "codeType": "serial-vs-manufacturer-number"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JN41",
+    "model": "G14E model-code family",
+    "powertrain": "Electric",
+    "notes": "Yamaha-hosted dealer catalog index identifies JN41 as the 1995–1996 G14 electric family. Exact serial applicability varies by parts fiche.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/parts-catalogs.html",
+    "cartSlug": "yamaha-g14"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JN31",
+    "model": "G14A model-code family",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha-hosted dealer catalog index identifies JN31 as G14 petrol. Confirm model year and complete code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/parts-catalogs.html",
+    "cartSlug": "yamaha-g14"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JN81",
+    "model": "G16E model-code family",
+    "powertrain": "Electric",
+    "notes": "Yamaha-hosted dealer parts catalog identifies JN81 as G16E (electric), 1996–2002.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/parts-catalogs.html",
+    "cartSlug": "yamaha-g16"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JN61",
+    "model": "G16A model-code family",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha-hosted dealer parts catalog identifies JN61 as a G16A gas model-code family.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/parts-catalogs.html",
+    "cartSlug": "yamaha-g16"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JR11",
+    "model": "G19E model-code family",
+    "powertrain": "Electric",
+    "notes": "Yamaha-hosted catalog lists G19E (JR11) model codes for 1996–2002. The inspected catalog does not verify a gas G19 family.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/parts-catalogs.html",
+    "cartSlug": "yamaha-g19"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JU01",
+    "model": "G22A model-code family",
+    "powertrain": "Gasoline",
+    "notes": "A Yamaha parts-catalog listing identifies 2003 G22A (JU01). This is one documented model-code reference, not a complete year range.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/parts-catalogs.html",
+    "cartSlug": "yamaha-g22"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JU21",
+    "model": "G22E model-code family",
+    "powertrain": "Electric",
+    "notes": "A Yamaha parts-catalog listing identifies 2005 G22E (JU21). Confirm the full model/serial before ordering.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/parts-catalogs.html",
+    "cartSlug": "yamaha-g22"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "YDRE",
+    "model": "Yamaha Drive / G29 electric model family",
+    "powertrain": "Electric; exact generation/system varies",
+    "notes": "Model designation, not a standalone year or voltage decoder. Yamaha documents multiple motor/control and battery configurations; read the full code and serial.",
+    "sourceUrl": "https://global.yamaha-motor.com/business/golfcar/support/parts/2-seater-fleet/",
+    "cartSlug": "yamaha-g29-drive"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "YDRA",
+    "model": "Yamaha Drive / G29 gas model family",
+    "powertrain": "Gasoline; exact generation varies",
+    "notes": "Model designation, not a standalone year decoder. Confirm full model code, engine and serial.",
+    "sourceUrl": "https://global.yamaha-motor.com/business/golfcar/support/parts/2-seater-fleet/",
+    "cartSlug": "yamaha-g29-drive"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J0B2",
+    "model": "DR2 gas EFI / QUIETECH EFI catalog entry",
+    "powertrain": "Gasoline / EFI",
+    "notes": "Official Yamaha parts index lists J0B family as QUIETECH EFI. Prefix identifies model code family, not an exact year or part cross by itself.",
+    "sourceUrl": "https://global.yamaha-motor.com/business/golfcar/support/parts/2-seater-fleet/",
+    "cartSlug": "yamaha-drive2"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J0J2",
+    "model": "DR2 electric AC model-code family",
+    "powertrain": "Electric / AC motor",
+    "notes": "Official Yamaha parts index lists J0J as AC motor. Confirm full model code and serial for exact parts fiche.",
+    "sourceUrl": "https://global.yamaha-motor.com/business/golfcar/support/parts/2-seater-fleet/",
+    "cartSlug": "yamaha-drive2"
+  }
+]

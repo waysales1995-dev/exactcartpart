@@ -1,0 +1,447 @@
+[
+  {
+    "slug": "club-car-ds-electric-36v",
+    "brand": "Club Car",
+    "model": "DS — 36V electric",
+    "years": "Documented editions: 1997, 2001–05; not a continuous fitment range",
+    "powertrain": [
+      "36V Electric"
+    ],
+    "voltage": "36V",
+    "serialLocation": "Most DS carts: under dash, passenger side; check frame/decal if missing.",
+    "summary": "Classic Club Car platform. DS parts split by year, powertrain and serial range; identify the vehicle before ordering.",
+    "sourceUrls": [
+      "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+      "https://www.buggiesunlimited.com/club-car-serial.asp"
+    ],
+    "confirmedSerialPrefixes": [
+      "A",
+      "AC",
+      "AQ",
+      "DS"
+    ],
+    "serialNote": "Club Car's official prefix directory includes multiple DS electric prefixes. Confirm the full serial against the directory.",
+    "commonPartSlugs": [
+      "club-car-1018232-01-brake-shoes"
+    ],
+    "knownPartsNote": "1016203 is a gas OHV belt and is not applicable to the electric drive system."
+  },
+  {
+    "slug": "club-car-ds-electric-48v",
+    "brand": "Club Car",
+    "model": "DS — 48V electric",
+    "years": "Documented PowerDrive System 48 editions include 1997 and 2001–05; confirm exact serial",
+    "powertrain": [
+      "48V Electric"
+    ],
+    "voltage": "48V",
+    "serialLocation": "Most DS carts: under dash, passenger side; check frame/decal if missing.",
+    "summary": "48-volt DS electric variants exist. Verify the exact year, motor/controller system and installed pack before buying electrical parts.",
+    "sourceUrls": [
+      "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+      "https://www.buggiesunlimited.com/club-car-serial.asp"
+    ],
+    "confirmedSerialPrefixes": [
+      "DS"
+    ],
+    "serialNote": "Use the complete serial number and official directory; prefix alone may not identify every component revision.",
+    "commonPartSlugs": [
+      "club-car-1018232-01-brake-shoes"
+    ],
+    "knownPartsNote": "Do not assume the 36V solenoid or a gas belt applies to this cart."
+  },
+  {
+    "slug": "club-car-ds-gas",
+    "brand": "Club Car",
+    "model": "DS — gas",
+    "years": "Selected gas/OHV applications; confirm exact year by serial",
+    "powertrain": [
+      "Gas"
+    ],
+    "voltage": "12V starting system (verify cart) ",
+    "engine": "Engine and clutch package vary by year",
+    "serialLocation": "Most DS carts: under dash, passenger side; check frame/decal if missing.",
+    "summary": "Gas DS configurations use a different belt and engine parts from electric DS carts. Confirm engine and serial before choosing a belt.",
+    "sourceUrls": [
+      "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+      "https://www.buggiesunlimited.com/club-car-serial.asp",
+      "https://all4carts.com/product/genuine-club-car-oem-belt-ohv-drive-1016203/"
+    ],
+    "confirmedSerialPrefixes": [
+      "AG"
+    ],
+    "serialNote": "Club Car's official serial directory identifies AG as Precedent/DS gasoline; check the full listing.",
+    "belt": {
+      "driveBelt": "1016203 is listed for selected DS/Precedent gas OHV applications; verify engine, year and serial.",
+      "starterGeneratorBelt": "Verify on cart",
+      "note": "A drive belt and starter/generator belt are not interchangeable.",
+      "sourceUrl": "https://all4carts.com/product/genuine-club-car-oem-belt-ohv-drive-1016203/"
+    },
+    "commonPartSlugs": [
+      "club-car-1016203-drive-belt",
+      "club-car-1018232-01-brake-shoes"
+    ],
+    "knownPartsNote": "OEM 1016203 listings include year exceptions; compare the old part and cart serial before ordering."
+  },
+  {
+    "slug": "club-car-precedent-electric",
+    "brand": "Club Car",
+    "model": "Precedent — electric",
+    "years": "Documented editions: 2005–06, 2009–11, 2016, 2018; not a continuous fitment range",
+    "powertrain": [
+      "36V Electric",
+      "48V Electric"
+    ],
+    "voltage": "48V is documented for selected editions; verify exact pack and serial",
+    "serialLocation": "Passenger-side dash/kick panel or below glove box; exact position varies.",
+    "summary": "Precedent electric models changed across IQ, Excel, ERIC and lithium configurations. Match voltage, controller and serial before ordering.",
+    "sourceUrls": [
+      "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+      "https://www.buggiesunlimited.com/club-car-serial.asp"
+    ],
+    "confirmedSerialPrefixes": [
+      "PQ",
+      "PH",
+      "AK",
+      "CE",
+      "CP"
+    ],
+    "serialNote": "Prefix families vary by model, powertrain and generation; use Club Car's official directory.",
+    "commonPartSlugs": [
+      "club-car-1018232-01-brake-shoes"
+    ],
+    "knownPartsNote": "1016203 is a gas OHV belt and is not applicable to the electric drive system."
+  },
+  {
+    "slug": "club-car-precedent-gas",
+    "brand": "Club Car",
+    "model": "Precedent — gas",
+    "years": "Introduced 2004; exact year/configuration varies",
+    "powertrain": [
+      "Gas"
+    ],
+    "voltage": "12V starting system (verify cart)",
+    "engine": "FE-series and later engine variants; verify engine tag",
+    "serialLocation": "Passenger-side dash/kick panel or below glove box; exact position varies.",
+    "summary": "Precedent gas parts depend on engine and serial range. Cross-check the engine tag before selecting belts or service parts.",
+    "sourceUrls": [
+      "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+      "https://all4carts.com/product/genuine-club-car-oem-belt-ohv-drive-1016203/"
+    ],
+    "confirmedSerialPrefixes": [
+      "AG",
+      "CF",
+      "DF"
+    ],
+    "serialNote": "Official prefix listings distinguish several Precedent gas variants. Confirm the prefix in the official directory.",
+    "belt": {
+      "driveBelt": "1016203 — selected OHV applications only; verify full fitment.",
+      "starterGeneratorBelt": "Verify on cart",
+      "note": "Confirm engine/clutch style and serial before order.",
+      "sourceUrl": "https://all4carts.com/product/genuine-club-car-oem-belt-ohv-drive-1016203/"
+    },
+    "commonPartSlugs": [
+      "club-car-1016203-drive-belt",
+      "club-car-1018232-01-brake-shoes"
+    ]
+  },
+  {
+    "slug": "club-car-tempo-onward",
+    "brand": "Club Car",
+    "model": "Tempo / Onward",
+    "years": "Generation and serial prefix identify the configuration",
+    "powertrain": [
+      "36V Electric",
+      "48V Electric",
+      "Gas"
+    ],
+    "voltage": "Verify pack / serial",
+    "serialLocation": "Passenger-side dash or kick panel on many models; verify on cart.",
+    "summary": "Tempo and Onward span multiple body, battery and powertrain configurations. Treat battery chemistry, controller and engine as serial-specific.",
+    "sourceUrls": [
+      "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+      "https://www.buggiesunlimited.com/club-car-serial.asp"
+    ],
+    "confirmedSerialPrefixes": [
+      "AN",
+      "AP",
+      "AS",
+      "AW",
+      "AX",
+      "AY",
+      "BH",
+      "BM",
+      "BN",
+      "BP",
+      "BQ",
+      "BR",
+      "BS",
+      "BT",
+      "BX",
+      "BY"
+    ],
+    "serialNote": "Official Club Car directory has current-generation Tempo/Onward prefixes and powertrain labels; consult it for the exact variant.",
+    "commonPartSlugs": []
+  },
+  {
+    "slug": "ezgo-marathon",
+    "brand": "EZGO",
+    "model": "Marathon",
+    "years": "Source disagreement: 1975/76–1993; catalog evidence includes 1989–1992. Verify exact model code.",
+    "powertrain": [
+      "36V Electric",
+      "Gas"
+    ],
+    "voltage": "Verify electric pack; gas systems vary",
+    "engine": "Resistor/series or gas configurations vary by year",
+    "serialLocation": "Beneath passenger-side glove box on many models.",
+    "summary": "Marathon is an older platform with year-specific electrical and mechanical changes. Read the manufacturer's number as well as the serial.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/ezgo-serial.asp"
+    ],
+    "serialNote": "E-Z-GO manufacturer numbers: the final two digits commonly indicate model year on the cited guide; early carts can differ.",
+    "commonPartSlugs": []
+  },
+  {
+    "slug": "ezgo-rxv-electric",
+    "brand": "EZGO",
+    "model": "RXV — electric",
+    "years": "Documented electric service parts from mid-MY2009; electrical packages vary by generation",
+    "powertrain": [
+      "48V Electric",
+      "AC Drive"
+    ],
+    "voltage": "48V lead-acid / AC, or 56.7V-class ELiTE lithium in documented editions; verify cart label",
+    "controllerFamily": "AC drive; verify installed components",
+    "serialLocation": "Under seat on the frame rail below the backrest (common location).",
+    "summary": "RXV electric uses a distinct AC drive architecture. Confirm serial/manufacturer code and voltage before selecting electrical parts.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/ezgo-serial.asp"
+    ],
+    "serialNote": "Year and configuration must be checked from the manufacturer's number and cart label.",
+    "commonPartSlugs": [
+      "ezgo-rxv-48v-solenoid-624317"
+    ],
+    "knownPartsNote": "48V solenoid listing applies only to specific 2016–2022 RXV electric / ELiTE variants, not every RXV."
+  },
+  {
+    "slug": "ezgo-rxv-gas",
+    "brand": "EZGO",
+    "model": "RXV — gas",
+    "years": "2008–present model family; verify year and engine",
+    "powertrain": [
+      "Gas"
+    ],
+    "voltage": "12V starting system (verify cart)",
+    "engine": "Engine variant must be read from cart label",
+    "serialLocation": "Under seat on the frame rail below the backrest (common location).",
+    "summary": "RXV gas and RXV electric are different service families. Use the manufacturer's number and engine identification for parts lookup.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/ezgo-serial.asp"
+    ],
+    "serialNote": "Don't select parts from RXV model name alone; check the cart label and installed engine.",
+    "commonPartSlugs": []
+  },
+  {
+    "slug": "ezgo-txt-electric-36v",
+    "brand": "EZGO",
+    "model": "TXT — electric (36V example)",
+    "years": "Year depends on series/controller; verify serial and parts manual",
+    "powertrain": [
+      "36V Electric"
+    ],
+    "voltage": "36V layout shown for a common TXT pack; confirm pack on vehicle",
+    "controllerFamily": "Series, DCS, PDS and AC variants are not interchangeable; check the exact cart",
+    "serialLocation": "Passenger glove box and/or frame rail below seat, depending on year.",
+    "summary": "TXT electric parts differ by voltage and drive system. The serial number alone is not the model year; use the manufacturer's number and controller type.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/ezgo-serial.asp"
+    ],
+    "serialNote": "Use the manufacturer's number and identify the controller; serial digits alone do not indicate year.",
+    "commonPartSlugs": [],
+    "knownPartsNote": "18408-G1 applies only to selected 36V heavy-duty E-Z-GO applications; verify terminals, controller and OEM number."
+  },
+  {
+    "slug": "ezgo-txt-electric-48v",
+    "brand": "EZGO",
+    "model": "TXT — electric (48V examples)",
+    "years": "Documented 48V manuals/catalogs: 2010, 2014; not a complete model range",
+    "powertrain": [
+      "48V Electric"
+    ],
+    "voltage": "48V documented for selected editions; other years/markets require verification",
+    "controllerFamily": "Series, DCS, PDS and AC variants are not interchangeable; check the exact cart",
+    "serialLocation": "Passenger glove box and/or frame rail below seat, depending on year.",
+    "summary": "TXT electric parts differ by voltage and drive system. The serial number alone is not the model year; use the manufacturer's number and controller type.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/ezgo-serial.asp"
+    ],
+    "serialNote": "E-Z-GO manufacturer number differs from the vehicle serial; match the number plate and installed controller.",
+    "commonPartSlugs": [],
+    "knownPartsNote": "Do not apply a 36V solenoid to this 48V example."
+  },
+  {
+    "slug": "ezgo-txt-gas",
+    "brand": "EZGO",
+    "model": "TXT — gas",
+    "years": "Documented references include MY2007 and MY2020; not a complete model range",
+    "powertrain": [
+      "Gas"
+    ],
+    "voltage": "12V starting system (verify cart)",
+    "engine": "Engine varies by year; verify engine tag",
+    "serialLocation": "Passenger glove box and/or frame rail below seat, depending on year.",
+    "summary": "TXT gas service parts depend on engine generation and serial range. Confirm the engine tag before ordering belts, filters or ignition parts.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/ezgo-serial.asp"
+    ],
+    "serialNote": "Use the manufacturer's number, not just the six- or seven-digit serial number, to help identify year.",
+    "commonPartSlugs": [
+      "ezgo-27739-g01-voltage-regulator"
+    ]
+  },
+  {
+    "slug": "yamaha-drive2",
+    "brand": "Yamaha",
+    "model": "Drive2",
+    "years": "Documented references: 2017 parts catalogs; 2021 and 2022 owner manuals; not a full model span",
+    "powertrain": [
+      "Gas",
+      "AC Drive"
+    ],
+    "voltage": "Varies by model code / battery package; verify label",
+    "engine": "Gas/electric and engine variants must be confirmed",
+    "serialLocation": "Location varies by model year; inspect under seat or frame label.",
+    "summary": "Drive2 includes multiple gas and electric configurations. Match the complete model code and serial number for fitment.",
+    "sourceUrls": [
+      "https://www.yamahagolfcarparts.com/what-year-is-my-golf-cart"
+    ],
+    "serialNote": "Use Yamaha model/serial information as a pair; a family name is not enough to establish voltage or fitment.",
+    "commonPartSlugs": [],
+    "confirmedSerialPrefixes": [
+      "J0B2",
+      "J0J2"
+    ]
+  },
+  {
+    "slug": "yamaha-g14",
+    "brand": "Yamaha",
+    "model": "G14",
+    "years": "1995–1996 catalogs (gas and electric); verify exact model code",
+    "powertrain": [
+      "Gas",
+      "36V Electric"
+    ],
+    "voltage": "Electric pack / engine must be confirmed on cart",
+    "engine": "Model/engine code varies by generation",
+    "serialLocation": "Location varies by model; inspect under seat, frame/rear bumper or body labels.",
+    "summary": "G14, G16 and G19 use distinct part families. Read the Yamaha model/serial code instead of treating the G-series as interchangeable.",
+    "sourceUrls": [
+      "https://www.yamahagolfcars.com.au/parts-catalogs.html"
+    ],
+    "serialNote": "Yamaha serial and model codes are generation-specific; use the vehicle code and serial together.",
+    "commonPartSlugs": [
+      "yamaha-10945-starter-generator-belt"
+    ],
+    "confirmedSerialPrefixes": [
+      "JN31",
+      "JN41"
+    ]
+  },
+  {
+    "slug": "yamaha-g16",
+    "brand": "Yamaha",
+    "model": "G16",
+    "years": "1996–2002 catalog family",
+    "powertrain": [
+      "Gas",
+      "36V Electric"
+    ],
+    "voltage": "G16E manual: six 6V batteries; confirm pack on cart",
+    "engine": "Model/engine code varies by generation",
+    "serialLocation": "Location varies by model; inspect under seat, frame/rear bumper or body labels.",
+    "summary": "G14, G16 and G19 use distinct part families. Read the Yamaha model/serial code instead of treating the G-series as interchangeable.",
+    "sourceUrls": [
+      "https://golfcars.yamaha-owners-manuals.com/om/LIT-19626-16-00.pdf",
+      "https://www.yamahagolfcars.com.au/parts-catalogs.html"
+    ],
+    "serialNote": "Yamaha serial and model codes are generation-specific; use the vehicle code and serial together.",
+    "commonPartSlugs": [],
+    "controllerFamily": "G16E controller parts vary by model/serial",
+    "confirmedSerialPrefixes": [
+      "JN61",
+      "JN62",
+      "JN81"
+    ]
+  },
+  {
+    "slug": "yamaha-g19",
+    "brand": "Yamaha",
+    "model": "G19",
+    "years": "1996–2002 catalog family for G19E; gas version not verified here",
+    "powertrain": [
+      "48V Electric"
+    ],
+    "voltage": "G19E manual: six 8V batteries in the documented pack",
+    "engine": "Model/engine code varies by generation",
+    "serialLocation": "Location varies by model; inspect under seat, frame/rear bumper or body labels.",
+    "summary": "G14, G16 and G19 use distinct part families. Read the Yamaha model/serial code instead of treating the G-series as interchangeable.",
+    "sourceUrls": [
+      "https://www.yamahagolfcars.com.au/uploads/2/0/7/5/20756704/g19-e_jr11_1996_2002_10jr1-100e4.pdf",
+      "https://yamaha-motor.com/parts/golf-car"
+    ],
+    "serialNote": "Yamaha serial and model codes are generation-specific; use the vehicle code and serial together.",
+    "commonPartSlugs": [],
+    "controllerFamily": "Verify controller by model code / serial",
+    "confirmedSerialPrefixes": [
+      "JR11"
+    ]
+  },
+  {
+    "slug": "yamaha-g22",
+    "brand": "Yamaha",
+    "model": "G22",
+    "years": "Documented G22A 2003 / G22E 2005 catalog examples; not a complete production span",
+    "powertrain": [
+      "Gas / Electric variants"
+    ],
+    "voltage": "G22E documentation shows 48V / six 8V; G22A is gasoline",
+    "engine": "Gas/electric version must be confirmed",
+    "serialLocation": "Location varies by model; inspect under seat, frame or rear bumper label.",
+    "summary": "G22 gas and electric parts differ. Use the exact model code and serial when crossing belts, brakes or electrical components.",
+    "sourceUrls": [
+      "https://www.yamahagolfcarparts.com/what-year-is-my-golf-cart"
+    ],
+    "serialNote": "Yamaha model codes such as Jxx are used with serial information; verify via model-specific reference.",
+    "commonPartSlugs": [],
+    "confirmedSerialPrefixes": [
+      "JU01",
+      "JU21"
+    ]
+  },
+  {
+    "slug": "yamaha-g29-drive",
+    "brand": "Yamaha",
+    "model": "G29 / The Drive",
+    "years": "Model family references begin in 2007; the 2007–2011 drive-belt fitment is specifically listed",
+    "powertrain": [
+      "Gas / Electric variants"
+    ],
+    "voltage": "48V is documented for electric examples; gas and electric variants differ",
+    "engine": "Gas/electric version must be confirmed",
+    "serialLocation": "Location varies by year; inspect under seat, rear frame/bumpers and model label.",
+    "summary": "The Drive/G29 gas and electric versions share a name but not all service parts. Match the Yamaha model code and serial before ordering.",
+    "sourceUrls": [
+      "https://www.yamahagolfcarparts.com/what-year-is-my-golf-cart"
+    ],
+    "serialNote": "Don't rely on a three-character code without checking the full model and serial.",
+    "commonPartSlugs": [
+      "yamaha-g29-2007-2011-drive-belt",
+      "yamaha-10945-starter-generator-belt"
+    ],
+    "confirmedSerialPrefixes": [
+      "YDRA",
+      "YDRE"
+    ]
+  }
+]

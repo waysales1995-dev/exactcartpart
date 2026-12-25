@@ -1,0 +1,192 @@
+[
+  {
+    "slug": "club-car-1016203-drive-belt",
+    "category": "drive-belt",
+    "name": "Club Car OHV drive belt",
+    "oemPartNumber": "1016203",
+    "brand": "Club Car",
+    "dimensions": "1 in wide × 37¾ in long (catalog listing)",
+    "notes": "Listed for Club Car DS / Precedent OHV gasoline vehicles. A supplier catalog describes 1992-up fitment, while an OEM-parts retailer lists year-specific exceptions. Match engine, serial and old belt before ordering.",
+    "crossReferences": [
+      {
+        "brand": "Stens listing",
+        "number": "265-111",
+        "note": "Same catalog entry as OEM replacement belt.",
+        "sourceUrl": "https://images.thdstatic.com/catalog/pdfImages/cb/cb8f8929-ed48-45b8-a00e-f8a9511e00c7.pdf"
+      }
+    ],
+    "compatibleCartSlugs": [
+      "club-car-ds-gas",
+      "club-car-precedent-gas"
+    ],
+    "fitmentNote": "Gas OHV only; not for electric carts. Confirm serial/engine and belt profile.",
+    "sourceUrls": [
+      "https://images.thdstatic.com/catalog/pdfImages/cb/cb8f8929-ed48-45b8-a00e-f8a9511e00c7.pdf",
+      "https://all4carts.com/product/genuine-club-car-oem-belt-ohv-drive-1016203/"
+    ],
+    "affiliateQuery": "Club Car 1016203 gas OHV drive belt",
+    "verified": true
+  },
+  {
+    "slug": "yamaha-10945-starter-generator-belt",
+    "category": "starter-generator-belt",
+    "name": "Yamaha 4-cycle starter / generator belt",
+    "oemPartNumber": "J55-H1173-00",
+    "brand": "Yamaha",
+    "dimensions": "Approx. ½ in × 35½ in",
+    "notes": "Supplier listing covers gas G2, G8, G9, G14 and G29/Drive; individual year ranges vary by model. This belt drives the starter-generator, not the clutch.",
+    "crossReferences": [
+      {
+        "brand": "Buggies Unlimited",
+        "number": "10945",
+        "note": "Supplier item number; OEM cross is J55-H1173-00.",
+        "sourceUrl": "https://www.buggiesunlimited.com/golf-cart/yamaha-g2-g8-g14-g29-drive-starter-and-generator-belt/10945"
+      }
+    ],
+    "compatibleCartSlugs": [
+      "yamaha-g14",
+      "yamaha-g29-drive"
+    ],
+    "fitmentNote": "Gas 4-cycle only. Check exact model and year. G16 is not listed on the cited item's fitment table; do not assume it fits.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/golf-cart/yamaha-g2-g8-g14-g29-drive-starter-and-generator-belt/10945"
+    ],
+    "affiliateQuery": "Yamaha J55-H1173-00 starter generator belt",
+    "verified": true
+  },
+  {
+    "slug": "yamaha-g29-2007-2011-drive-belt",
+    "category": "drive-belt",
+    "name": "Yamaha G29 / Drive gas drive belt (2007–2011)",
+    "oemPartNumber": "JW1-G6241-00",
+    "brand": "Yamaha",
+    "dimensions": "1 1/16 in × 41 1/8 in OD",
+    "notes": "Supplier lists OEM cross JW1-G6241-00 and JW1-G6241-10-00 for Yamaha gas G29/Drive, 2007–2011.",
+    "crossReferences": [
+      {
+        "brand": "Yamaha OEM cross",
+        "number": "JW1-G6241-10-00",
+        "note": "Alternate OEM number shown by supplier.",
+        "sourceUrl": "https://www.buggiesunlimited.com/golf-cart/2007-11-yamaha-g29-drive-drive-belt-replacement/6882"
+      }
+    ],
+    "compatibleCartSlugs": [
+      "yamaha-g29-drive"
+    ],
+    "fitmentNote": "Do not use for electric G29 carts or later gas-drive clutch revisions without checking the old belt and serial.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/golf-cart/2007-11-yamaha-g29-drive-drive-belt-replacement/6882"
+    ],
+    "affiliateQuery": "Yamaha G29 JW1-G6241-00 drive belt 2007 2011",
+    "verified": true
+  },
+  {
+    "slug": "ezgo-18408-g1-solenoid",
+    "category": "solenoid",
+    "name": "E-Z-GO 36V heavy-duty solenoid, 4-terminal",
+    "oemPartNumber": "18408-G1",
+    "brand": "EZGO",
+    "voltage": "36V coil / 36V electric application",
+    "terminals": "4 terminal",
+    "currentRating": "100 A continuous; 400 A inrush (listed specs)",
+    "notes": "Supplier heavy-duty replacement listing; silver contacts, #124 series. It is not a universal solenoid for every 36V cart.",
+    "crossReferences": [
+      {
+        "brand": "Buggies Unlimited",
+        "number": "1155",
+        "note": "Supplier item number.",
+        "sourceUrl": "https://www.buggiesunlimited.com/golf-cart/ezgo-heavy-duty-36v-solenoid/1155"
+      }
+    ],
+    "compatibleCartSlugs": [],
+    "fitmentNote": "Supplier describes selected E-Z-GO electric 36V heavy-duty applications. This catalog has no model-specific cross established; verify terminal layout, coil voltage, cable posts and controller before purchase.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/golf-cart/ezgo-heavy-duty-36v-solenoid/1155"
+    ],
+    "affiliateQuery": "E-Z-GO 18408-G1 36 volt solenoid",
+    "verified": true
+  },
+  {
+    "slug": "ezgo-rxv-48v-solenoid-624317",
+    "category": "solenoid",
+    "name": "E-Z-GO RXV 48V solenoid (2016–2022 listed variants)",
+    "oemPartNumber": "624317",
+    "brand": "EZGO",
+    "voltage": "48V",
+    "terminals": "4 terminal",
+    "currentRating": "Verify on cart",
+    "notes": "Supplier replacement listing shows 624317 and 649373 among the replacement numbers for listed RXV electric variants. Confirm the original number and controller before ordering.",
+    "crossReferences": [
+      {
+        "brand": "E-Z-GO replacement number",
+        "number": "649373",
+        "note": "Listed as an additional replacement number by the supplier.",
+        "sourceUrl": "https://au.fridayparts.com/48v-solenoid-relay-624317-649373-684-4841-022-29-for-e-z-go-golf-cart-rxv-2016-up"
+      },
+      {
+        "brand": "Additional supplier cross",
+        "number": "649371",
+        "note": "Listed by supplier for specified RXV variants.",
+        "sourceUrl": "https://au.fridayparts.com/48v-solenoid-relay-624317-649373-684-4841-022-29-for-e-z-go-golf-cart-rxv-2016-up"
+      }
+    ],
+    "compatibleCartSlugs": [
+      "ezgo-rxv-electric"
+    ],
+    "fitmentNote": "Supplier lists selected 2016–2022 RXV Electric 48V / ELiTE variants. Not universal to all RXV generations; verify vehicle serial and installed solenoid.",
+    "sourceUrls": [
+      "https://au.fridayparts.com/48v-solenoid-relay-624317-649373-684-4841-022-29-for-e-z-go-golf-cart-rxv-2016-up"
+    ],
+    "affiliateQuery": "EZGO RXV 624317 48V solenoid",
+    "verified": true
+  },
+  {
+    "slug": "club-car-1018232-01-brake-shoes",
+    "category": "brake-shoes",
+    "name": "Club Car self-adjusting brake shoes",
+    "oemPartNumber": "1018232-01",
+    "brand": "Club Car",
+    "dimensions": "Front: 1 3/16 × 6 in; rear: 1 3/16 × 6 1/16 in (supplier listing)",
+    "notes": "Supplier listing identifies 1995-up Club Car DS and Precedent applications. Includes two front and two rear shoes in that listing.",
+    "crossReferences": [],
+    "compatibleCartSlugs": [
+      "club-car-ds-electric-36v",
+      "club-car-ds-electric-48v",
+      "club-car-ds-gas",
+      "club-car-precedent-electric",
+      "club-car-precedent-gas"
+    ],
+    "fitmentNote": "Check drum style, model year and shoe orientation. Brake shoes are safety-critical; inspect both sides and follow the cart's service manual.",
+    "sourceUrls": [
+      "https://www.cartpartsplus.com/club-car-brake-shoes-95-07"
+    ],
+    "affiliateQuery": "Club Car 1018232-01 brake shoe set DS Precedent",
+    "verified": true
+  },
+  {
+    "slug": "ezgo-27739-g01-voltage-regulator",
+    "category": "voltage-regulator",
+    "name": "E-Z-GO TXT gas voltage regulator",
+    "oemPartNumber": "27739-G01",
+    "brand": "EZGO",
+    "voltage": "12V charging system (verify cart)",
+    "notes": "Supplier listing fits 1993-up E-Z-GO TXT gas 295cc and 350cc 4-cycle models.",
+    "crossReferences": [
+      {
+        "brand": "Buggies Unlimited",
+        "number": "6153",
+        "note": "Supplier item number.",
+        "sourceUrl": "https://www.buggiesunlimited.com/golf-cart/1993-up-ezgo-txt-gas-voltage-regulator/6153"
+      }
+    ],
+    "compatibleCartSlugs": [
+      "ezgo-txt-gas"
+    ],
+    "fitmentNote": "Gas-only charging component; verify engine displacement, model and serial. Not for electric carts.",
+    "sourceUrls": [
+      "https://www.buggiesunlimited.com/golf-cart/1993-up-ezgo-txt-gas-voltage-regulator/6153"
+    ],
+    "affiliateQuery": "EZGO 27739-G01 TXT gas voltage regulator",
+    "verified": true
+  }
+]
