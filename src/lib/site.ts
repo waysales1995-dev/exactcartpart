@@ -1,7 +1,10 @@
 export const SITE_NAME = "ExactCartPart";
 export const SITE_URL = "https://exactcartpart.com";
+
 export const AFFILIATE_TRACKING = {
-  active: false,
+  active: true,
+  amazonTag: "exactcartpart-20",
+  ebayCampId: "5339292613",
   outboundPath: "/out",
-  note: "Retailer search links are plain links in this preview; no affiliate tracking is active.",
+  note: "As an Amazon Associate and eBay Partner, ExactCartPart may earn from qualifying purchases.",
 } as const;
