@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /out/
+
+Sitemap: https://exactcartpart.com/sitemap.xml
