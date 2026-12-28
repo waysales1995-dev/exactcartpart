@@ -1,0 +1,72 @@
+name: Build & Update deploy-assets
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/**"
+      - "public/**"
+      - "scripts/validate-catalog.mjs"
+      - "next.config.ts"
+      - "package.json"
+      - "tailwind.config.js"
+      - ".github/workflows/build-deploy-assets.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Validate catalog
+        run: node scripts/validate-catalog.mjs
+
+      - name: Build static export
+        run: npm run build
+
+      - name: Update deploy-assets (preserving existing images & apple-icon)
+        run: |
+          mkdir -p /tmp/preserved-assets
+          if [ -d "deploy-assets/images" ]; then
+            cp -r deploy-assets/images /tmp/preserved-assets/
+          fi
+          if [ -f "deploy-assets/apple-icon.png" ]; then
+            cp deploy-assets/apple-icon.png /tmp/preserved-assets/
+          fi
+
+          rm -rf deploy-assets/*
+          cp -r out/* deploy-assets/
+
+          if [ -d "/tmp/preserved-assets/images" ] && [ ! -d "deploy-assets/images" ]; then
+            cp -r /tmp/preserved-assets/images deploy-assets/
+          fi
+          if [ -f "/tmp/preserved-assets/apple-icon.png" ] && [ ! -f "deploy-assets/apple-icon.png" ]; then
+            cp /tmp/preserved-assets/apple-icon.png deploy-assets/
+          fi
+
+      - name: Commit updated deploy-assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deploy-assets
+          if git diff --cached --quiet; then
+            echo "No changes in deploy-assets."
+          else
+            git commit -m "chore: rebuild deploy-assets [skip ci]"
+            git push
+          fi
