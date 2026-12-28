@@ -1,0 +1,34 @@
+name: Validate Catalog
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/data/*.json"
+      - "scripts/validate-catalog.mjs"
+      - ".github/workflows/validate-catalog.yml"
+  pull_request:
+    paths:
+      - "src/data/*.json"
+      - "scripts/validate-catalog.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run catalog validation
+        run: node scripts/validate-catalog.mjs
