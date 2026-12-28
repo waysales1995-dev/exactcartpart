@@ -1,5 +1,76 @@
 [
-  {"slug":"36v-six-6v","name":"36V series pack — six 6V batteries","nominalPackVoltage":"36V","commonLayouts":["6 × 6V batteries in series"],"note":"Common arrangement shown for DS and TXT examples in the supplied wiring reference. Diagram orientation and cable path are cart-specific; photograph the existing pack before disconnecting it.","sourceUrls":["https://files.manuscdn.com/search-media/310419663026711691/ErRRGF752nS3Lqis29OSou/rMTvK22R4mw6PL9zbXVkDS.jpg"]},
-  {"slug":"48v-six-8v","name":"48V series pack — six 8V batteries","nominalPackVoltage":"48V","commonLayouts":["6 × 8V batteries in series"],"note":"Common arrangement shown for Club Car DS and Yamaha examples in the supplied diagram. Confirm battery voltage, terminal positions and the exact cable path on the vehicle.","sourceUrls":["https://files.manuscdn.com/search-media/310419663026711691/ErRRGF752nS3Lqis29OSou/rMTvK22R4mw6PL9zbXVkDS.jpg"]},
-  {"slug":"48v-four-12v","name":"48V series pack — four 12V batteries","nominalPackVoltage":"48V","commonLayouts":["4 × 12V batteries in series"],"note":"The supplied reference shows this arrangement for a Club Car Precedent example. Not a universal pack layout; verify the cart and battery labels.","sourceUrls":["https://files.manuscdn.com/search-media/310419663026711691/ErRRGF752nS3Lqis29OSou/rMTvK22R4mw6PL9zbXVkDS.jpg"]}
+  {
+    "slug": "36v-six-6v",
+    "name": "36V series pack — six 6V batteries",
+    "nominalPackVoltage": "36V",
+    "commonLayouts": [
+      "6 × 6V batteries in series"
+    ],
+    "note": "Common arrangement shown for DS and TXT examples in the supplied wiring reference. Diagram orientation and cable path are cart-specific; photograph the existing pack before disconnecting it.",
+    "sourceUrls": [
+      "https://files.manuscdn.com/search-media/310419663026711691/ErRRGF752nS3Lqis29OSou/rMTvK22R4mw6PL9zbXVkDS.jpg"
+    ]
+  },
+  {
+    "slug": "48v-six-8v",
+    "name": "48V series pack — six 8V batteries",
+    "nominalPackVoltage": "48V",
+    "commonLayouts": [
+      "6 × 8V batteries in series"
+    ],
+    "note": "Common arrangement shown for Club Car DS and Yamaha examples in the supplied diagram. Confirm battery voltage, terminal positions and the exact cable path on the vehicle.",
+    "sourceUrls": [
+      "https://files.manuscdn.com/search-media/310419663026711691/ErRRGF752nS3Lqis29OSou/rMTvK22R4mw6PL9zbXVkDS.jpg"
+    ]
+  },
+  {
+    "slug": "48v-four-12v",
+    "name": "48V series pack — four 12V batteries",
+    "nominalPackVoltage": "48V",
+    "commonLayouts": [
+      "4 × 12V batteries in series"
+    ],
+    "note": "The supplied reference shows this arrangement for a Club Car Precedent example. Not a universal pack layout; verify the cart and battery labels.",
+    "sourceUrls": [
+      "https://files.manuscdn.com/search-media/310419663026711691/ErRRGF752nS3Lqis29OSou/rMTvK22R4mw6PL9zbXVkDS.jpg"
+    ]
+  },
+  {
+    "slug": "48v-lithium-single-pack-club-car",
+    "name": "48V lithium single-pack overview — Club Car LPMS",
+    "nominalPackVoltage": "48V-class lithium (verify cart)",
+    "commonLayouts": [
+      "Factory lithium pack managed by Club Car LPMS (4kWh standard, 7kWh upgrade described officially)"
+    ],
+    "note": "Club Car describes LPMS lithium with 4kWh and 7kWh options, monitoring power delivery and balancing demand. Lithium carts are not wired like six/ four-battery lead-acid series packs; identify the installed pack from the cart label before any cable or charger work.",
+    "sourceUrls": [
+      "https://www.clubcar.com/en-us/lithium-golf-cart-batteries"
+    ]
+  },
+  {
+    "slug": "48v-elite-lithium-ezgo",
+    "name": "ELiTE lithium overview — E-Z-GO (Samsung SDI / BMS)",
+    "nominalPackVoltage": "48V-class lithium (verify cart)",
+    "commonLayouts": [
+      "ELiTE lithium pack with Battery Management System (Samsung SDI cells per E-Z-GO)"
+    ],
+    "note": "E-Z-GO describes ELiTE lithium as zero-maintenance with a Battery Management System monitoring efficiency, temperature, charge state and health, and charging about twice as fast as lead-acid with the World Charger. Do not apply lead-acid watering/equalizing practice to ELiTE packs.",
+    "sourceUrls": [
+      "https://ezgo.txtsv.com/personal/shopping-tools/why-e-z-go/technology/elite-lithium"
+    ]
+  },
+  {
+    "slug": "48v-lithium-star-ev-sirius-capella",
+    "name": "48V lithium / lead-acid options — STAR EV Sirius & Capella",
+    "nominalPackVoltage": "48V",
+    "commonLayouts": [
+      "Sirius: STAR Smart Lithium 80/105/160/210Ah options or 8 × 6V Trojan T-105 lead-acid listed",
+      "Capella: 6 × 8V deep-cycle or 80–210Ah lithium options listed"
+    ],
+    "note": "STAR EV official specs list both lithium capacities and lead-acid layouts varying by Sirius/Capella variant, with 48V AC controllers (350A–450A). Confirm which pack is installed from the cart label; cable sets and chargers are pack-specific.",
+    "sourceUrls": [
+      "https://www.starev.com/sirius",
+      "https://starev.com/capella"
+    ]
+  }
 ]
