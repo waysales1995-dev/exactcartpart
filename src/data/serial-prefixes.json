@@ -215,5 +215,593 @@
     "notes": "Official Yamaha parts index lists J0J as AC motor. Confirm full model code and serial for exact parts fiche.",
     "sourceUrl": "https://global.yamaha-motor.com/business/golfcar/support/parts/2-seater-fleet/",
     "cartSlug": "yamaha-drive2"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AA",
+    "model": "Precedent DS Electric PowerDrive",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists AA as Precedent DS Electric PowerDrive. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-ds-electric-48v"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AB",
+    "model": "Precedent DS V-Glide",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists AB as Precedent DS V-Glide. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-ds-electric-48v"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "DS",
+    "model": "Precedent DS Electric Power Drive",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists DS as Precedent DS Electric Power Drive. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-ds-electric-48v"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "HA",
+    "model": "Precedent DS Electric",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists HA as Precedent DS Electric. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-ds-electric-48v"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AJ",
+    "model": "Precedent i3 Gasoline",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists AJ as Precedent i3 Gasoline. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-gas"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AK",
+    "model": "Precedent i3 Electric",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists AK as Precedent i3 Electric. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-electric"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "CE",
+    "model": "Precedent i2L IQ Electric",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists CE as Precedent i2L IQ Electric. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-electric"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "CF",
+    "model": "Precedent i2L Gasoline FE350",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists CF as Precedent i2L Gasoline FE350. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-gas"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "DF",
+    "model": "Precedent Gasoline ECH440 2 Non-Lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists DF as Precedent Gasoline ECH440 2 Non-Lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-precedent-gas"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AP",
+    "model": "Tempo 2+2 Li-Ion ERIC 4 Non-lifted",
+    "powertrain": "Lithium electric",
+    "notes": "Official Club Car directory lists AP as Tempo 2+2 Li-Ion ERIC 4 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AS",
+    "model": "Tempo Stretch/4Fun Li-Ion ERIC 4 Non-lifted",
+    "powertrain": "Lithium electric",
+    "notes": "Official Club Car directory lists AS as Tempo Stretch/4Fun Li-Ion ERIC 4 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BM",
+    "model": "Tempo Connect Gasoline EX-40 2 Non-lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists BM as Tempo Connect Gasoline EX-40 2 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BN",
+    "model": "Tempo Connect Electric ERIC 2 Non-lifted",
+    "powertrain": "Electric / ERIC",
+    "notes": "Official Club Car directory lists BN as Tempo Connect Electric ERIC 2 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BP",
+    "model": "Tempo 2+2 Gasoline EX-40 4 Non-lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists BP as Tempo 2+2 Gasoline EX-40 4 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BT",
+    "model": "Tempo Stretch/4Fun Electric ERIC 4 Non-lifted",
+    "powertrain": "Electric / ERIC",
+    "notes": "Official Club Car directory lists BT as Tempo Stretch/4Fun Electric ERIC 4 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BX",
+    "model": "Tempo Connect Gasoline ECH440 2 Non-lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists BX as Tempo Connect Gasoline ECH440 2 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BY",
+    "model": "Tempo 2+2 Gasoline ECH440 4 Non-lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists BY as Tempo 2+2 Gasoline ECH440 4 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BH",
+    "model": "Onward Electric ERIC 6 Non-Lifted",
+    "powertrain": "Electric / ERIC",
+    "notes": "Official Club Car directory lists BH as Onward Electric ERIC 6 Non-Lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BS",
+    "model": "Onward Gasoline ECH440 4 Non-lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists BS as Onward Gasoline ECH440 4 Non-lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "AY",
+    "model": "Onward Gasoline ECH440 6 Non-Lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists AY as Onward Gasoline ECH440 6 Non-Lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BW",
+    "model": "Onward Gasoline ECH440 4 Lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists BW as Onward Gasoline ECH440 4 Lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "BZ",
+    "model": "Onward Gasoline EX-40 6 Lifted",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists BZ as Onward Gasoline EX-40 6 Lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "DK",
+    "model": "Onward HP Li-Ion 2-Passenger Non-Lifted",
+    "powertrain": "Lithium electric",
+    "notes": "Official Club Car directory lists DK as Onward HP Li-Ion 2-Passenger Non-Lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "DL",
+    "model": "Onward HP Li-Ion 4-Passenger Non-Lifted",
+    "powertrain": "Lithium electric",
+    "notes": "Official Club Car directory lists DL as Onward HP Li-Ion 4-Passenger Non-Lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "DM",
+    "model": "Onward HP Li-Ion 4-Passenger Lifted",
+    "powertrain": "Lithium electric",
+    "notes": "Official Club Car directory lists DM as Onward HP Li-Ion 4-Passenger Lifted. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-tempo-onward"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "DQ",
+    "model": "Carryall 502 Electric DC 2",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists DQ as Carryall 502 Electric DC 2. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-carryall"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "DR",
+    "model": "Carryall 502 Gasoline ECH440 2",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists DR as Carryall 502 Gasoline ECH440 2. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-carryall"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "MA",
+    "model": "Carryall 500 Gasoline ECH440 2-Pass",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists MA as Carryall 500 Gasoline ECH440 2-Pass. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-carryall"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "MB",
+    "model": "Carryall 550 Gasoline ECH440 2-Pass",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists MB as Carryall 550 Gasoline ECH440 2-Pass. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-carryall"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "MC",
+    "model": "Carryall 300 Gasoline ECH440",
+    "powertrain": "Gasoline",
+    "notes": "Official Club Car directory lists MC as Carryall 300 Gasoline ECH440. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-carryall"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "ME",
+    "model": "Carryall 500 Electric QuiQ 2-Pass",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists ME as Carryall 500 Electric QuiQ 2-Pass. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-carryall"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "MF",
+    "model": "Carryall 300 Electric ERIC",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists MF as Carryall 300 Electric ERIC. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-carryall"
+  },
+  {
+    "brand": "Club Car",
+    "prefix": "MM",
+    "model": "Carryall 550 Electric QuiQ 2-Pass",
+    "powertrain": "Electric",
+    "notes": "Official Club Car directory lists MM as Carryall 550 Electric QuiQ 2-Pass. Use the full serial to confirm exact build.",
+    "sourceUrl": "https://www.clubcar.com/en-us/resources/club-car-model-serial-prefix",
+    "cartSlug": "club-car-carryall"
+  },
+  {
+    "brand": "EZGO",
+    "prefix": "",
+    "model": "Marathon manufacturer-number guidance (1976–1993)",
+    "powertrain": "Check manufacturer's number and cart label",
+    "notes": "Buggies Unlimited guide: Marathon (76-93) plate is beneath the passenger-side glove box; serial is 6–7 digits and does not indicate model year; manufacturer's number is one letter followed by 3–4 numbers and the last two digits represent the model year.",
+    "sourceUrl": "https://www.buggiesunlimited.com/ezgo-serial.asp",
+    "cartSlug": "ezgo-marathon",
+    "codeType": "manufacturer-number"
+  },
+  {
+    "brand": "EZGO",
+    "prefix": "",
+    "model": "TXT / Medalist manufacturer-number guidance (1994–present)",
+    "powertrain": "Check manufacturer's number and cart label",
+    "notes": "Buggies Unlimited guide: Medalist & TXT (94–present) serial/manufacturer numbers are on a plate inside the passenger-side glove box; serial is 6 or 7 digits and does not indicate model year; manufacturer's number last two digits show the model year. TXT 1996+ also on sticker under seat on frame rail below backrest.",
+    "sourceUrl": "https://www.buggiesunlimited.com/ezgo-serial.asp",
+    "cartSlug": "ezgo-txt-gas",
+    "codeType": "manufacturer-number"
+  },
+  {
+    "brand": "EZGO",
+    "prefix": "",
+    "model": "RXV identification guidance (2008 & up)",
+    "powertrain": "Check cart label",
+    "notes": "Buggies Unlimited guide: RXV (2008 & up) serial/manufacturer sticker is under the seat on the frame rail that runs under the backrest. Read the full label; RXV electric and gas are different service families.",
+    "sourceUrl": "https://www.buggiesunlimited.com/ezgo-serial.asp",
+    "cartSlug": "ezgo-rxv-electric",
+    "codeType": "manufacturer-number"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J10",
+    "model": "G1 petrol (1979 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists J10 serials as G1 petrol (1979 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g2-g8-g9-g11"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J17",
+    "model": "G1 petrol (1982 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists J17 serials as G1 petrol (1982 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g2-g8-g9-g11"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J38",
+    "model": "G2 petrol (1985 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists J38 serials as G2 petrol (1985 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g2-g8-g9-g11"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J55",
+    "model": "G2 petrol (1989 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists J55 serials as G2 petrol (1989 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g2-g8-g9-g11"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J42",
+    "model": "G3 petrol (1986 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists J42 serials as G3 petrol (1986 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J50",
+    "model": "G5 petrol (1990 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists J50 serials as G5 petrol (1990 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JF2",
+    "model": "G8 petrol (1990 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JF2 serials as G8 petrol (1990 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g2-g8-g9-g11"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JG5",
+    "model": "G9 petrol (1991 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JG5 serials as G9 petrol (1991 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g2-g8-g9-g11"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JJ3",
+    "model": "G11 petrol (1993 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JJ3 serials as G11 petrol (1993 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g2-g8-g9-g11"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JR3",
+    "model": "G11 petrol (1997 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JR3 serials as G11 petrol (1997 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g2-g8-g9-g11"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JN3",
+    "model": "G14 petrol model code (1995–96)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JN3 serials as G14 petrol model code (1995–96). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g14"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JN4",
+    "model": "G14 electric model code (1995–96)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists JN4 serials as G14 electric model code (1995–96). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g14"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JN6",
+    "model": "G16 petrol model code (1996–2000 examples)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JN6 serials as G16 petrol model code (1996–2000 examples). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g16"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JN8",
+    "model": "G16 electric model code (1996–2000 examples)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists JN8 serials as G16 electric model code (1996–2000 examples). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g16"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JR1",
+    "model": "G19 electric model code (1996–2002 examples)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists JR1 serials as G19 electric model code (1996–2002 examples). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g19"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JR8",
+    "model": "G20 petrol model code (2000–2002)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JR8 serials as G20 petrol model code (2000–2002). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JR6",
+    "model": "G21 petrol model code (2001–2004)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JR6 serials as G21 petrol model code (2001–2004). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JU0",
+    "model": "G22 petrol model code (2003–2004 examples)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JU0 serials as G22 petrol model code (2003–2004 examples). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g22"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JU2",
+    "model": "G22 electric model code (2003 example)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists JU2 serials as G22 electric model code (2003 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g22"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JU5",
+    "model": "G23 petrol model code (2004 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JU5 serials as G23 petrol model code (2004 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JW1",
+    "model": "G29/YDR petrol model code (2007 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JW1 serials as G29/YDR petrol model code (2007 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g29-drive"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JW2",
+    "model": "G29/YDR electric model code (2007 example)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists JW2 serials as G29/YDR electric model code (2007 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": "yamaha-g29-drive"
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J14",
+    "model": "G1 electric (1980 example)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists J14 serials as G1 electric (1980 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J41",
+    "model": "G2 electric (1985 example)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists J41 serials as G2 electric (1985 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "J51",
+    "model": "G5 electric (1990 example)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists J51 serials as G5 electric (1990 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JF3",
+    "model": "G8 electric (1990 example)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists JF3 serials as G8 electric (1990 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JG6",
+    "model": "G9 electric (1991 example)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists JG6 serials as G9 electric (1991 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JC0",
+    "model": "YDR PTV petrol model code (2010 example)",
+    "powertrain": "Gasoline",
+    "notes": "Yamaha model lookup lists JC0 serials as YDR PTV petrol model code (2010 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
+  },
+  {
+    "brand": "Yamaha",
+    "prefix": "JC1",
+    "model": "YDR PTV electric model code (2010 example)",
+    "powertrain": "Electric",
+    "notes": "Yamaha model lookup lists JC1 serials as YDR PTV electric model code (2010 example). The 3-character code plus serial identifies the model family; confirm the full code on the cart.",
+    "sourceUrl": "https://www.yamahagolfcars.com.au/golf-car-model-lookup.html",
+    "cartSlug": null
   }
 ]
