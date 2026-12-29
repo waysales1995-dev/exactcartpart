@@ -10,6 +10,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/carts",
     "/parts",
+    "/guides",
+    "/guides/repair-vs-replace-36v-vs-48v",
+    "/guides/used-golf-cart-buyer-guide",
+    "/guides/lithium-conversion-guide",
     "/serial-decoder",
     "/specs",
     "/contact",
@@ -29,6 +33,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return paths.map((path) => ({
     url: `${SITE_URL}${path}/`,
     changeFrequency: path === "" ? "weekly" : "monthly",
-    priority: path === "" ? 1 : path.startsWith("/carts/") || path.startsWith("/parts/") ? 0.8 : 0.6,
+    priority:
+      path === ""
+        ? 1
+        : path.startsWith("/carts/") || path.startsWith("/parts/") || path.startsWith("/guides")
+        ? 0.8
+        : 0.6,
   }));
 }
