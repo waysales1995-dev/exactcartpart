@@ -14,6 +14,10 @@ on:
       - ".github/workflows/build-deploy-assets.yml"
   workflow_dispatch:
 
+concurrency:
+  group: deploy-assets-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -29,6 +33,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: "npm"
 
       - name: Install dependencies
         run: npm install
@@ -41,7 +46,7 @@ jobs:
 
       - name: Update deploy-assets (preserving existing images & apple-icon)
         run: |
-          mkdir -p /tmp/preserved-assets
+          mkdir -p /tmp/preserved-assets deploy-assets
           if [ -d "deploy-assets/images" ]; then
             cp -r deploy-assets/images /tmp/preserved-assets/
           fi
@@ -68,5 +73,11 @@ jobs:
             echo "No changes in deploy-assets."
           else
             git commit -m "chore: rebuild deploy-assets [skip ci]"
-            git push
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                exit 0
+              fi
+              sleep 2
+            done
+            exit 1
           fi
