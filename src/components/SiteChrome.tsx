@@ -17,8 +17,9 @@ export function SiteHeader() {
         <nav className="main-nav" aria-label="Primary">
           <Link href="/carts">Cart models</Link>
           <Link href="/parts">Parts index</Link>
+          <Link href="/guides">Buyer guides</Link>
           <Link href="/serial-decoder">Serial decoder</Link>
-          <Link href="/specs">Specs &amp; guides</Link>
+          <Link href="/specs">Specs</Link>
         </nav>
         <Link href="/serial-decoder" className="header-cta">
           Identify my cart <span>→</span>
@@ -42,6 +43,7 @@ export function SiteFooter() {
         <div className="footer-links">
           <Link href="/carts">Cart index</Link>
           <Link href="/parts">Parts index</Link>
+          <Link href="/guides">Buyer guides</Link>
           <Link href="/serial-decoder">Serial decoder</Link>
           <Link href="/specs">Shop specs</Link>
           <Link href="/affiliate-disclosure">Affiliate disclosure</Link>
