@@ -68,6 +68,8 @@ export interface PartRecord {
   fitmentNote?: string | null;
   sourceUrls: string[];
   affiliateQuery?: string | null;
+  amazonAsin?: string | null;
+  amazonDirectUrl?: string | null;
   verified: boolean;
 }
 
