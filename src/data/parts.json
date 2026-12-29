@@ -25,6 +25,8 @@
       "https://all4carts.com/product/genuine-club-car-oem-belt-ohv-drive-1016203/"
     ],
     "affiliateQuery": "Club Car 1016203 gas OHV drive belt",
+    "amazonAsin": "B085KXCH4R",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B085KXCH4R?tag=exactcartpart-20",
     "verified": true
   },
   {
@@ -45,13 +47,16 @@
     ],
     "compatibleCartSlugs": [
       "yamaha-g14",
-      "yamaha-g29-drive"
+      "yamaha-g29-drive",
+      "yamaha-g2-g8-g9-g11"
     ],
     "fitmentNote": "Gas 4-cycle only. Check exact model and year. G16 is not listed on the cited item's fitment table; do not assume it fits.",
     "sourceUrls": [
       "https://www.buggiesunlimited.com/golf-cart/yamaha-g2-g8-g14-g29-drive-starter-and-generator-belt/10945"
     ],
     "affiliateQuery": "Yamaha J55-H1173-00 starter generator belt",
+    "amazonAsin": "B07F99P37Z",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07F99P37Z?tag=exactcartpart-20",
     "verified": true
   },
   {
@@ -78,6 +83,8 @@
       "https://www.buggiesunlimited.com/golf-cart/2007-11-yamaha-g29-drive-drive-belt-replacement/6882"
     ],
     "affiliateQuery": "Yamaha G29 JW1-G6241-00 drive belt 2007 2011",
+    "amazonAsin": "B07F969XYC",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07F969XYC?tag=exactcartpart-20",
     "verified": true
   },
   {
@@ -104,6 +111,8 @@
       "https://www.buggiesunlimited.com/golf-cart/ezgo-heavy-duty-36v-solenoid/1155"
     ],
     "affiliateQuery": "E-Z-GO 18408-G1 36 volt solenoid",
+    "amazonAsin": "B0CNXCSLPS",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B0CNXCSLPS?tag=exactcartpart-20",
     "verified": true
   },
   {
@@ -138,6 +147,8 @@
       "https://au.fridayparts.com/48v-solenoid-relay-624317-649373-684-4841-022-29-for-e-z-go-golf-cart-rxv-2016-up"
     ],
     "affiliateQuery": "EZGO RXV 624317 48V solenoid",
+    "amazonAsin": "B09V178FF7",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B09V178FF7?tag=exactcartpart-20",
     "verified": true
   },
   {
@@ -161,6 +172,8 @@
       "https://www.cartpartsplus.com/club-car-brake-shoes-95-07"
     ],
     "affiliateQuery": "Club Car 1018232-01 brake shoe set DS Precedent",
+    "amazonAsin": "B0744CCB6J",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B0744CCB6J?tag=exactcartpart-20",
     "verified": true
   },
   {
@@ -187,6 +200,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1993-up-ezgo-txt-gas-voltage-regulator/6153"
     ],
     "affiliateQuery": "EZGO 27739-G01 TXT gas voltage regulator",
+    "amazonAsin": "B07F134ZRH",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07F134ZRH?tag=exactcartpart-20",
     "verified": true
   },
   {
@@ -211,6 +226,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1992-96-club-car-gas-starter-and-generator-belt/11001"
     ],
     "affiliateQuery": "Club Car 1015241 starter generator belt 1992 1996 OHV",
+    "amazonAsin": "B08GCWYB35",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B08GCWYB35?tag=exactcartpart-20",
     "verified": true,
     "dimensions": "13/32 in × 31-1/2 in (supplier listing)",
     "fitmentNote": "1992–96 OHV gas only per supplier. Do not use on 1988–91 / 1994 applications that use 1014290; verify engine and old belt."
@@ -237,6 +254,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1988-91-club-car-ds-gas-starter-and-generator-belt/10994"
     ],
     "affiliateQuery": "Club Car 1014290 starter generator belt DS gas",
+    "amazonAsin": null,
+    "amazonDirectUrl": null,
     "verified": true,
     "dimensions": "3/8 in × 32-3/4 in (supplier listing)",
     "fitmentNote": "1988–91 application per supplier; supplier table also notes 1994 in item title — verify serial/engine before ordering."
@@ -271,6 +290,8 @@
       "https://www.buggiesunlimited.com/golf-cart/club-car-ezgo-oil-filter-replacement/2168"
     ],
     "affiliateQuery": "Club Car 1016467 oil filter FE290 FE350",
+    "amazonAsin": "B08NCNYQBK",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B08NCNYQBK?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "Gas DS/Precedent only. Confirm FE290/FE350 engine; pre-1992 setup differs per supplier."
   },
@@ -296,6 +317,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1992-up-club-car-ds-air-filter/11024"
     ],
     "affiliateQuery": "Club Car 1015426 air filter DS gas 1992 up",
+    "amazonAsin": "B0013XZVA2",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B0013XZVA2?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "DS gas 1992-up per supplier. Precedent gas uses a different filter assembly — do not interchange by appearance."
   },
@@ -321,6 +344,8 @@
       "https://www.golfcarttiresupply.com/club-car-precedent-replacement-air-filter-fits-2004/"
     ],
     "affiliateQuery": "Club Car Precedent gas air filter 2004 up FE350",
+    "amazonAsin": "B08D8D6W1Z",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B08D8D6W1Z?tag=exactcartpart-20",
     "verified": false,
     "dimensions": "ID 1-3/4 in × OD 3-1/2 in × H 7-3/8 in (supplier listing)",
     "fitmentNote": "2004+ Precedent gas only per supplier. Compare dimensions and old filter; OEM number not stated on the cited listing."
@@ -347,6 +372,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1997-up-club-car-ds-electric-36v-4-terminal-silver-solenoid/1120"
     ],
     "affiliateQuery": "Club Car 1019759-01 36V solenoid DS",
+    "amazonAsin": "B078Y9NKB1",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B078Y9NKB1?tag=exactcartpart-20",
     "verified": true,
     "voltage": "36V coil / 36V electric application",
     "terminals": "4 terminal",
@@ -381,6 +408,8 @@
       "https://www.buggiesunlimited.com/golf-cart/2000-up-club-car-ds-48v-solenoid/5722"
     ],
     "affiliateQuery": "Club Car 1019087-01 48V solenoid DS Precedent",
+    "amazonAsin": "B073VJPS6J",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B073VJPS6J?tag=exactcartpart-20",
     "verified": true,
     "voltage": "48V",
     "terminals": "4 terminal",
@@ -408,6 +437,8 @@
       "https://www.buggiesunlimited.com/golf-cart/2015-up-club-car-precedent-48v-slot-mounted-solenoid-without-diode/17-250"
     ],
     "affiliateQuery": "Club Car 102865901 Precedent 48V slot solenoid",
+    "amazonAsin": null,
+    "amazonDirectUrl": null,
     "verified": true,
     "voltage": "48V",
     "terminals": "Verify on cart (slot-mount listing)",
@@ -436,6 +467,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1992-up-club-car-gas-voltage-regulator/6355"
     ],
     "affiliateQuery": "Club Car 1027112-01 gas voltage regulator",
+    "amazonAsin": "B09BJF7166",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B09BJF7166?tag=exactcartpart-20",
     "verified": true,
     "voltage": "12V charging system (verify cart)",
     "fitmentNote": "Gas-only charging component; verify model/serial. Not for electric carts."
@@ -456,6 +489,8 @@
       "https://www.viersgolfcars.com/products/club-car-forward-reverse-switch-for-electric-48v-carts"
     ],
     "affiliateQuery": "Club Car 101856002 forward reverse switch 48V",
+    "amazonAsin": "B071KX2V37",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B071KX2V37?tag=exactcartpart-20",
     "verified": true,
     "voltage": "48V electric application (per listing)",
     "fitmentNote": "48V DS/Precedent per listing. Older series DS carts use lever-style assemblies (e.g. 1017530-04) — verify switch style before ordering."
@@ -489,6 +524,8 @@
       "https://www.nivelparts.com/f-r-switch-assy/p/5720"
     ],
     "affiliateQuery": "Club Car 1017530-04 forward reverse switch DS series",
+    "amazonAsin": "B098D6XS72",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B098D6XS72?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "Series DS lever assembly only. Not the later single-pole rocker switch (101856002); confirm microswitch count and lever style."
   },
@@ -514,9 +551,12 @@
       "https://www.buggiesunlimited.com/golf-cart/4-gauge-battery-cable-set-for-1995-up-48v-club-car-ds/17-376"
     ],
     "affiliateQuery": "Club Car DS 48V 4 gauge battery cable set 14 inch",
+    "amazonAsin": "B07DB1Y8Q9",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07DB1Y8Q9?tag=exactcartpart-20",
     "verified": false,
     "dimensions": "Set of (5) 14 in cables, 4-gauge (supplier listing)",
-    "fitmentNote": "1995-up DS 48V per supplier. Photograph existing pack and measure cables before ordering; gauge/length sets are layout-specific."
+    "fitmentNote": "1995-up DS 48V per supplier. Photograph existing pack and measure cables before ordering; gauge/length sets are layout-specific.",
+    "voltage": "48V application"
   },
   {
     "slug": "club-car-ds-36v-cable-set-17-342",
@@ -540,9 +580,12 @@
       "https://www.buggiesunlimited.com/golf-cart/6-gauge-battery-cable-set-for-36v-club-car-ds-and-yamaha-g2-g8-g9/17-342"
     ],
     "affiliateQuery": "Club Car DS 36V 6 gauge battery cable set",
+    "amazonAsin": "B010EJMVIA",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B010EJMVIA?tag=exactcartpart-20",
     "verified": false,
     "dimensions": "Set of (5) 12 in cables, 6-gauge (supplier listing)",
-    "fitmentNote": "DS 36V 1981–2005 per supplier. 6-gauge is stock-rated; heavy upgrades may need 4-gauge. Verify pack layout and lengths first."
+    "fitmentNote": "DS 36V 1981–2005 per supplier. 6-gauge is stock-rated; heavy upgrades may need 4-gauge. Verify pack layout and lengths first.",
+    "voltage": "36V application"
   },
   {
     "slug": "club-car-1016072-solenoid-36v-universal",
@@ -578,6 +621,8 @@
       "https://www.buggiesunlimited.com/golf-cart/club-car-ezgo-yamaha-36v-solenoid/1142"
     ],
     "affiliateQuery": "Club Car 1016072 36V solenoid 4 terminal",
+    "amazonAsin": "B08HK2PM5M",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B08HK2PM5M?tag=exactcartpart-20",
     "verified": true,
     "voltage": "36V",
     "terminals": "4 terminal",
@@ -605,6 +650,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1994-13-ezgo-medalist-txt-drive-belt/10979"
     ],
     "affiliateQuery": "EZGO 72054-G01 TXT gas drive belt",
+    "amazonAsin": "B08YNM8K7S",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B08YNM8K7S?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "1994–2013 gas TXT/Medalist per supplier. 2010-up Kawasaki applications use 618630 — confirm engine/clutch generation."
   },
@@ -632,6 +679,8 @@
       "https://golfcartgurus.com/products/drive-belt-ez-g-10-up-txt-rxv"
     ],
     "affiliateQuery": "EZGO 618630 TXT RXV gas drive belt 2010 up",
+    "amazonAsin": "B098HW742W",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B098HW742W?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "2010-up TXT/RXV gas per suppliers. Not for 1994–2013 Fuji-Robin applications (72054-G01); verify engine and clutch."
   },
@@ -657,6 +706,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1980-93-ezgo-marathon-medalist-starter-generator-belt/11029"
     ],
     "affiliateQuery": "EZGO 16548-G1 Marathon starter generator belt",
+    "amazonAsin": "B07ZS3TM26",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07ZS3TM26?tag=exactcartpart-20",
     "verified": true,
     "dimensions": "1/2 in × 35-3/4 in (supplier listing)",
     "fitmentNote": "1980–93 Marathon/Medalist gas per supplier. Later TXT starter belts differ; verify year and engine."
@@ -684,6 +735,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1991-up-ezgo-4-cycle-oil-pump-filter/2114"
     ],
     "affiliateQuery": "EZGO 26591-G01 oil filter 4 cycle gas",
+    "amazonAsin": "B01KQ0FEQ8",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B01KQ0FEQ8?tag=exactcartpart-20",
     "verified": true,
     "dimensions": "1.5 in tall (supplier listing)",
     "fitmentNote": "1991-up 4-cycle gas per supplier (table: EZGO All gas 1991–Current). RXV gas has a separate listed OEM 607454 on another supplier page — verify engine before applying to RXV."
@@ -716,6 +769,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1996-05-ezgo-medalist-txt-air-filter/10963"
     ],
     "affiliateQuery": "EZGO 72368-G01 air filter TXT gas 1996 2005",
+    "amazonAsin": "B0D6236PVM",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B0D6236PVM?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "1996–2005 gas per supplier. Later engines/airboxes differ; compare old filter and housing."
   },
@@ -753,6 +808,8 @@
       "https://www.buggiesunlimited.com/golf-cart/2010-up-ezgo-txt-48v-solenoid/8311"
     ],
     "affiliateQuery": "EZGO 612711 TXT 48V solenoid 2010 up",
+    "amazonAsin": "B07P3GYXFX",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07P3GYXFX?tag=exactcartpart-20",
     "verified": true,
     "voltage": "48V",
     "terminals": "4 terminal",
@@ -781,6 +838,8 @@
       "https://www.buggiesunlimited.com/golf-cart/2000-up-ezgo-with-pds-forward-and-reverse-switch/9640"
     ],
     "affiliateQuery": "EZGO 74323-G01 PDS forward reverse switch TXT",
+    "amazonAsin": "B08B8GTLD4",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B08B8GTLD4?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "PDS TXT electric only per supplier. Series carts use a different F/R arrangement and RXV is explicitly excluded."
   },
@@ -806,9 +865,12 @@
       "https://www.buggiesunlimited.com/golf-cart/4-gauge-battery-cable-set-for-19945-up-48v-ezgo-txt/17-381"
     ],
     "affiliateQuery": "EZGO TXT 48V 4 gauge battery cable set",
+    "amazonAsin": null,
+    "amazonDirectUrl": null,
     "verified": false,
     "dimensions": "(1) 8 in + (4) 16 in cables, 4-gauge (supplier listing)",
-    "fitmentNote": "Text says 2010-up 48V; fitment table says 1994–Current electric TXT. Measure existing cables and confirm pack layout before ordering."
+    "fitmentNote": "Text says 2010-up 48V; fitment table says 1994–Current electric TXT. Measure existing cables and confirm pack layout before ordering.",
+    "voltage": "48V application"
   },
   {
     "slug": "ezgo-txt-36v-cable-set-17-377",
@@ -832,9 +894,12 @@
       "https://www.buggiesunlimited.com/golf-cart/4-gauge-battery-cable-set-for-19945-2014-36v-ezgo-txt/17-377"
     ],
     "affiliateQuery": "EZGO TXT 36V 4 gauge battery cable set",
+    "amazonAsin": null,
+    "amazonDirectUrl": null,
     "verified": false,
     "dimensions": "(4) 9.5 in + (1) 12 in cables, 4-gauge (supplier listing)",
-    "fitmentNote": "1994.5–2014 TXT 36V per supplier. Verify pack layout and cable lengths on the cart first."
+    "fitmentNote": "1994.5–2014 TXT 36V per supplier. Verify pack layout and cable lengths on the cart first.",
+    "voltage": "36V application"
   },
   {
     "slug": "ezgo-607454-oil-filter-rxv",
@@ -858,6 +923,8 @@
       "https://www.buggiesunlimited.com/golf-cart/club-car-ezgo-oil-filter-replacement/2168"
     ],
     "affiliateQuery": "EZGO RXV 607454 oil filter gas 2008 up",
+    "amazonAsin": "B06VWCMFCK",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B06VWCMFCK?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "RXV 2008-up gas per supplier. Do not confuse with 26591-G01 (1991-up Fuji-Robin style); verify engine tag."
   },
@@ -883,6 +950,8 @@
       "https://www.buggiesunlimited.com/golf-cart/club-car-ezgo-oil-filter-replacement/2168"
     ],
     "affiliateQuery": "Cushman 833438 oil filter 327 engine",
+    "amazonAsin": null,
+    "amazonDirectUrl": null,
     "verified": true,
     "fitmentNote": "Only the Cushman 327 air-cooled gas application named on the listing. Hauler gas variants with other engines need their own filter record."
   },
@@ -905,12 +974,15 @@
       "yamaha-g14",
       "yamaha-g16",
       "yamaha-g22",
-      "yamaha-g29-drive"
+      "yamaha-g29-drive",
+      "yamaha-g2-g8-g9-g11"
     ],
     "sourceUrls": [
       "https://www.buggiesunlimited.com/golf-cart/1985-2007-and-g29-2012-2016-yamaha-4-cycle-drive-belt/1339"
     ],
     "affiliateQuery": "Yamaha J55-G6241-00 drive belt G14 G16 G22",
+    "amazonAsin": "B07FPXPBR2",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07FPXPBR2?tag=exactcartpart-20",
     "verified": true,
     "dimensions": "1-3/16 in × 39 in (supplier listing)",
     "fitmentNote": "Gas models/years in supplier table only (G14 1995–96, G16 1996–2002, G22 2003–07, G29 2012–16). Electric carts excluded; 2007–2011 G29 uses JW1-G6241-00 record."
@@ -938,6 +1010,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1996-07-yamaha-g16-g19-g20-g21-g22-4-cycle-start-and-generator-belt/11016"
     ],
     "affiliateQuery": "Yamaha JN6-H1173-00 starter generator belt G16 G22",
+    "amazonAsin": "B008KNFZOU",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B008KNFZOU?tag=exactcartpart-20",
     "verified": true,
     "dimensions": "1/2 in × 35-3/8 in OD (supplier listing)",
     "fitmentNote": "Gas G16/G20/G21/G22 per supplier table (G19 row is listed as Electric and is not claimed here). Distinct from the J55-H1173-00 belt on the existing 10945 record."
@@ -972,6 +1046,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1996-16-yamaha-g16-g20-g21-g22-g29-drive-air-filter/2125"
     ],
     "affiliateQuery": "Yamaha JN6-E4450-00 air filter G16 G22 Drive",
+    "amazonAsin": "B07X7KWCM2",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07X7KWCM2?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "Gas models in supplier table only (G16 1996–2002, G22 2003–07, G29 2007–16). Electric carts have no air filter."
   },
@@ -997,6 +1073,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1979-96-yamaha-g1-and-g14-air-filter/2132"
     ],
     "affiliateQuery": "Yamaha JF7-14450-01 air filter G14 gas",
+    "amazonAsin": "B0BRWQGB82",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B0BRWQGB82?tag=exactcartpart-20",
     "verified": true,
     "dimensions": "5-1/2 in W × 6 in H (supplier listing)",
     "fitmentNote": "G14 gas 1995–96 in supplier table (G1 rows are not mapped to a G1 cart record here). Verify filter type before ordering."
@@ -1023,6 +1101,8 @@
       "https://www.buggiesunlimited.com/golf-cart/1990-01-yamaha-g8-g9-g11-air-filter/2123"
     ],
     "affiliateQuery": "Yamaha J38-14450-00 air filter G8 G9 G11",
+    "amazonAsin": "B07X81M9F2",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07X81M9F2?tag=exactcartpart-20",
     "verified": true,
     "dimensions": "Verify on cart (supplier listing)",
     "fitmentNote": "Early Yamaha G8/G9/G11 gas per supplier table (G11 1993-2001, G8 1990-1994, G9 1991-1995); mapped to the combined early-G cart record. Verify model code (JG5/JF2/JJ3) on the cart."
@@ -1052,12 +1132,15 @@
       "yamaha-g14",
       "yamaha-g16",
       "yamaha-g22",
-      "yamaha-g29-drive"
+      "yamaha-g29-drive",
+      "yamaha-g2-g8-g9-g11"
     ],
     "sourceUrls": [
       "https://www.buggiesunlimited.com/golf-cart/1990-07-yamaha-g8-g9-g14-g16-g20-g21-g22-gas-voltage-regulator/5422"
     ],
     "affiliateQuery": "Yamaha JF2-81910-01 voltage regulator G14 G16 G22",
+    "amazonAsin": "B09BG2BQJT",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B09BG2BQJT?tag=exactcartpart-20",
     "verified": true,
     "voltage": "12V charging system (verify cart)",
     "fitmentNote": "Gas models/years in supplier table only. Electric carts excluded."
@@ -1079,12 +1162,15 @@
     ],
     "compatibleCartSlugs": [
       "yamaha-g14",
-      "yamaha-g16"
+      "yamaha-g16",
+      "yamaha-g2-g8-g9-g11"
     ],
     "sourceUrls": [
       "https://www.buggiesunlimited.com/golf-cart/1985-up-yamaha-g2-g8-g9-g14-g16-g20-gas-12v-4-terminal-solenoid/1161"
     ],
     "affiliateQuery": "Yamaha JF2-H1950-00 12V gas solenoid G14 G16",
+    "amazonAsin": "B0FL1RDF72",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B0FL1RDF72?tag=exactcartpart-20",
     "verified": true,
     "voltage": "12V coil (gas starting system)",
     "terminals": "4 terminal",
@@ -1113,6 +1199,8 @@
       "https://www.buggiesunlimited.com/golf-cart/2003-16-yamaha-g22-g29-drive-12-volt-solenoid/9391"
     ],
     "affiliateQuery": "Yamaha JW1-H1950-00 12V solenoid G22 Drive gas",
+    "amazonAsin": "B0DYDWZ4YX",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B0DYDWZ4YX?tag=exactcartpart-20",
     "verified": true,
     "voltage": "12V coil (gas starting system)",
     "terminals": "4 terminal",
@@ -1140,6 +1228,8 @@
       "https://www.buggiesunlimited.com/golf-cart/2017-up-yamaha-drive-2-gas-drive-belt/24-065"
     ],
     "affiliateQuery": "Yamaha Drive2 J0D-G6241-00-00 drive belt gas",
+    "amazonAsin": "B08L5MPYFB",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B08L5MPYFB?tag=exactcartpart-20",
     "verified": true,
     "fitmentNote": "Drive2 gas 2017-up per supplier. Not interchangeable with J55/JW1 G29-era belts without verifying clutch generation."
   },
@@ -1196,6 +1286,8 @@
       "https://www.nivelparts.com/brake-shoe-4-ezgoyamaha/p/4266"
     ],
     "affiliateQuery": "EZGO TXT brake shoes 70795-G01 Yamaha G14 G16",
+    "amazonAsin": "B07F97SHKY",
+    "amazonDirectUrl": "https://www.amazon.com/dp/B07F97SHKY?tag=exactcartpart-20",
     "verified": true,
     "dimensions": "Verify lining size on cart (supplier listing)",
     "fitmentNote": "New-Bendix applications in Nivel fitment only. RXV electric (disc/hydraulic generations) is not claimed. Brake shoes are safety-critical; inspect both sides and follow the service manual."
